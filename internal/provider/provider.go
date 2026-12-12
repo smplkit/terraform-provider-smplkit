@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: MIT
+
 // Package provider implements the Terraform provider for smplkit.
 package provider
 

@@ -1,6 +1,6 @@
 # terraform-provider-smplkit
 
-The official Terraform provider for [smplkit](https://smplkit.com). Manage
+The official Terraform provider for [smplkit](https://github.com/smplkit), an open-source, self-hosted suite of application infrastructure: **Config**, **Flags**, **Logging**, **Audit** and **Jobs**, with Postgres as the only dependency. It works against a smplkit server that you run yourself; self-hosting docs are coming soon.
 configurations, feature flags, audit forwarders, log groups, environments,
 services, and scheduled jobs with Terraform.
 
@@ -82,26 +82,14 @@ python3 ~/projects/.github/platform/seed-acceptance-account.py
 make testacc-local
 ```
 
-See `~/projects/.github/docs/local-testing.md` for the full story. The
-prod-only `make testacc` target (used by the e2e suite against an ephemeral
-production account) is unchanged and still requires an explicit
-`SMPLKIT_API_URL`.
+`make testacc` runs the same suite against any smplkit server and requires an
+explicit `SMPLKIT_API_URL`.
 
 The tests cover create/read/update/delete, `terraform import`, and drift
 for each resource. Header values on `smplkit_audit_forwarder` are
 deliberately excluded from `ImportStateVerify` because the audit service
 encrypts them at rest and reads return `<redacted>`.
 
-### Production smoke
-
-Production smoke lives in a separate private repo,
-[`terraform-provider-smplkit-smoke`](https://github.com/smplkit/terraform-provider-smplkit-smoke).
-The split is a trust-boundary choice: the smoke needs the
-production `APP_AUTH_SECRET` (the platform's JWT signing key) to mint
-a verified throwaway account, and hosting that workflow in a public
-repo would put the secret one workflow-injection PR away from a
-leak. The private repo runs the smoke daily and on manual dispatch,
-against the latest GitHub Release of this provider.
 
 ## Publishing
 
@@ -122,6 +110,13 @@ ASCII; the release workflow detects the format and decodes if needed
 
 ## Commit conventions
 
-`fix:` prefix per the org-wide pre-launch SDK convention. Other conventional
-types are allowed but should be picked deliberately — see the org-wide
-`CLAUDE.md` for the rules.
+We use [Conventional Commits](https://www.conventionalcommits.org/); releases are cut from
+commit messages. See [CONTRIBUTING.md](CONTRIBUTING.md).
+
+## License
+
+The Terraform provider is licensed under the [MIT License](LICENSE). The smplkit servers and console are licensed under AGPL-3.0; the SDKs and tools are MIT, so you can use them in applications under any license.
+
+## Contributing
+
+Contributions are welcome. See [CONTRIBUTING.md](CONTRIBUTING.md). Contributors sign a CLA the first time they open a pull request. Please report security issues privately, as described in [SECURITY.md](https://github.com/smplkit/.github/blob/main/SECURITY.md).

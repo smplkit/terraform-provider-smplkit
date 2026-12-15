@@ -66,7 +66,7 @@ func requireAccDestructive(t *testing.T) {
 			"whatever account SMPLKIT_API_KEY holds (they do NOT create a throwaway account). Set " +
 			"SMPLKIT_ACC_DESTRUCTIVE=1 only when SMPLKIT_API_URL / SMPLKIT_API_KEY target a dedicated " +
 			"throwaway account whose data may be destroyed (ADR-052 §2.8). Locally, use " +
-			"`make testacc-local`; see ~/projects/.github/docs/local-testing.md.")
+			"`make testacc-local`; see ~/projects/internal/docs/local-testing.md.")
 	}
 }
 

@@ -72,10 +72,10 @@ account (ADR-052 §2.8).
 ```bash
 # Local development against the local platform (ADR-042). Requires the
 # product services + Caddy + the app service running — see
-# ~/projects/.github/platform/ for the orchestration.
+# ~/projects/internal/platform/ for the orchestration.
 #
 # Provision the dedicated, isolated local-acceptance account once:
-python3 ~/projects/.github/platform/seed-acceptance-account.py
+python3 ~/projects/internal/platform/seed-acceptance-account.py
 #
 # Then run against it. testacc-local reads the [local-acceptance] profile
 # from ~/.smplkit and sets SMPLKIT_API_URL + SMPLKIT_ACC_DESTRUCTIVE=1.

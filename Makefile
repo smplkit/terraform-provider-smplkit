@@ -45,8 +45,8 @@ testacc-local: ## Run acceptance tests against the LOCAL platform (ADR-042) as t
 		echo "  'development' environment to free a managed slot. Run them ONLY as the dedicated," >&2; \
 		echo "  isolated local-acceptance account — never your dev/preview account, and never the" >&2; \
 		echo "  prod-only 'testacc' target here. Provision the account once with:" >&2; \
-		echo "    python3 ~/projects/.github/platform/seed-acceptance-account.py" >&2; \
-		echo "  (see ~/projects/.github/docs/local-testing.md)." >&2; \
+		echo "    python3 ~/projects/internal/platform/seed-acceptance-account.py" >&2; \
+		echo "  (see ~/projects/internal/docs/local-testing.md)." >&2; \
 		exit 1; \
 	fi; \
 	TF_ACC=1 SMPLKIT_API_URL="http://localhost" SMPLKIT_API_KEY="$$key" SMPLKIT_ACC_DESTRUCTIVE=1 \

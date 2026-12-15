@@ -115,7 +115,7 @@ commit messages. See [CONTRIBUTING.md](CONTRIBUTING.md).
 
 ## License
 
-The Terraform provider is licensed under the [MIT License](LICENSE). The smplkit servers and console are licensed under AGPL-3.0; the SDKs and tools are MIT, so you can use them in applications under any license.
+The Terraform provider is licensed under the [Mozilla Public License 2.0](LICENSE) (MPL-2.0), the license of the HashiCorp provider scaffold it started from. The smplkit servers and console are licensed under AGPL-3.0; the SDKs and tools are MIT, so you can use them in applications under any license.
 
 ## Contributing
 

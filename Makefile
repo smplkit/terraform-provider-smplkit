@@ -29,7 +29,7 @@ testacc: ## Run acceptance tests. Destructive e2e — point ONLY at an ephemeral
 		echo "  environments and delete the seeded 'development' environment to free a slot." >&2; \
 		echo "  Per ADR-052 §2.8 they must run only against an ephemeral production account — never the" >&2; \
 		echo "  local dev platform. Run them via the e2e suite" >&2; \
-		echo "  (e2e/tests/tools/test_terraform_acceptance.py), or set SMPLKIT_API_URL explicitly" >&2; \
+		echo "  (tests/e2e/tests/tools/test_terraform_acceptance.py in smplkit/smplkit), or set SMPLKIT_API_URL explicitly" >&2; \
 		echo "  to a throwaway-account endpoint (e.g. https://app.smplkit.com)." >&2; \
 		exit 1; \
 	fi; \

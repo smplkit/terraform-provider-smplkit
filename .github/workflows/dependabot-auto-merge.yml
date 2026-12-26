@@ -9,7 +9,7 @@ name: dependabot-auto-merge
 # Other gomod bumps, github-actions bumps, and all majors land as PRs
 # for review. CI is the gate: if build/vet/lint/test or the tfplugindocs
 # sync check fail on the bumped dependency, the PR sits open until a
-# human investigates. Same model as smplkit/app's auto-merge workflow.
+# human investigates. Same model as smplkit/smplkit's auto-merge workflow.
 
 on:
   pull_request:

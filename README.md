@@ -7,7 +7,7 @@ services, and scheduled jobs with Terraform.
 The provider is a thin wrapper over the public [Go SDK](https://github.com/smplkit/go-sdk)'s
 **management client** — pure CRUD over the documented public API, no
 auto-registration side-effects, no hand-rolled HTTP, no internal packages.
-See [ADR-052](https://github.com/smplkit/app/blob/main/docs/adrs/ADR-052-terraform.md)
+See [ADR-052](https://github.com/smplkit/smplkit/blob/main/docs/adrs/ADR-052-terraform.md)
 for the design.
 
 ## Quick start
